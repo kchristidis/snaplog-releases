@@ -1,6 +1,6 @@
 # Snaplog Privacy
 
-Last updated: December 5, 2026
+Last updated: December 8, 2026
 
 Snaplog processes screenshots and recognized text on the Mac where it runs. It
 does not upload screenshots, OCR text, window titles, browser URLs, preferences,

@@ -1,7 +1,7 @@
 # Snaplog Support
 
-Report a problem or request a feature through
-[GitHub Issues](https://github.com/kchristidis/snaplog-releases/issues).
+Report a problem or request a feature by email:
+[snaplog@kostas.net](mailto:snaplog@kostas.net).
 
 Include the Snaplog version and build from the app bundle, the macOS version,
 the expected result, the actual result, and clear reproduction steps. In Snaplog Settings, choose **Diagnostic Log** to show the

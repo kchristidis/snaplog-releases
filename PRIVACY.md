@@ -25,16 +25,17 @@ focused window title, and Automation access to read the active tab URL from
 Safari, Google Chrome, Arc, Brave, Microsoft Edge, or Vivaldi. Accessibility and
 browser metadata are optional and do not block the core screenshot path.
 
-Agent capture is off by default. When enabled, programs running as your Mac
+Agent screenshots are off by default. Choosing Copy Configuration or Install in
+Settings → Agents turns them on. When on, programs running as your Mac
 user can request a rectangle through Snaplog’s CLI or local MCP server without an
 interactive selection. Snaplog returns the paths to the PNG and searchable
-HTML and the text recognition status. The same programs can also search the
+HTML and the text recognition status. Whether or not agent screenshots are on, the same programs can search the
 screenshots in Snaplog’s output folder and read their recognized text and
 metadata, copy one to the clipboard, or move one to the Trash. An agent with
 file access can read those files according to its own permissions and privacy
 settings. Agent captures skip frontmost app, window title and browser URL
-collection and leave the clipboard alone. You can turn off new requests at any
-time in Settings under **Connect to Agent**.
+collection and leave the clipboard alone. You can turn off new captures at any
+time in Settings under **Agents**.
 
 ## Purchases and Licensing
 

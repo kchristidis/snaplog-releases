@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "snaplog": {
-      "command": "sh",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/snaplog-mcp"]
+      "command": "/Applications/Snaplog.app/Contents/MacOS/Snaplog",
+      "args": ["--mcp"]
     }
   }
 }

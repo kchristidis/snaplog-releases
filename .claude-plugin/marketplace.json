@@ -1,0 +1,14 @@
+{
+  "name": "snaplog",
+  "description": "Snaplog for Claude: capture and search screenshots on your Mac.",
+  "owner": {
+    "name": "Kostas Christidis",
+    "url": "https://kostas.net/"
+  },
+  "plugins": [
+    {
+      "name": "snaplog",
+      "source": "./plugin"
+    }
+  ]
+}

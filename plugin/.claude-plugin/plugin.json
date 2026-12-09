@@ -1,0 +1,20 @@
+{
+  "name": "snaplog",
+  "displayName": "Snaplog",
+  "version": "1.0.0",
+  "description": "Capture, search, read, copy and trash searchable Mac screenshots with Snaplog, a macOS menu bar app. Needs Snaplog installed in /Applications.",
+  "author": {
+    "name": "Kostas Christidis",
+    "url": "https://kostas.net/"
+  },
+  "homepage": "https://kostas.net/snaplog/",
+  "repository": "https://github.com/kchristidis/snaplog-releases",
+  "keywords": [
+    "macos",
+    "screenshots",
+    "ocr",
+    "spotlight",
+    "mcp"
+  ],
+  "license": "MIT"
+}

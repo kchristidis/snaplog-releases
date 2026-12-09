@@ -10,6 +10,9 @@ Snaplog stores the following data locally:
 
 - PNG screenshots and their sibling HTML artifacts in the directory the user
   selects.
+- A local search index under `~/Library/Application Support/dev.snaplog.Snaplog/SearchIndex/`
+  (excluded from backups) storing recognized text, metadata, and word boxes so
+  search opens instantly without re-reading every page.
 - App preferences in the current macOS user's preferences store.
 - Trial and license activation state in the current macOS user's login Keychain
   using device-only items, with the signed trial record also mirrored in local
@@ -60,9 +63,11 @@ capturing for up to 14 days after its last successful verification.
 
 ## Automatic Updates
 
-Snaplog includes the Sparkle updater. Automatic update checks are off by
-default. When the user chooses Check for Updates, or enables automatic checks
-in Settings, Snaplog contacts the public Snaplog update feed and may download
+Snaplog includes the Sparkle updater. Automatic update checks are off until
+the user turns them on. The second time Snaplog opens, it asks once whether to
+check for updates automatically, and the answer can be changed in Settings.
+When the user chooses Check for Updates, or has turned on automatic checks,
+Snaplog contacts the public Snaplog update feed and may download
 an update from GitHub. Update requests disclose ordinary network request data,
 such as the user's IP address, plus a user agent containing the Snaplog and
 Sparkle versions. Snaplog disables Sparkle system profiling and does not append

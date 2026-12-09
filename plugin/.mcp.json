@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snaplog": {
+      "command": "/Applications/Snaplog.app/Contents/MacOS/Snaplog",
+      "args": ["--mcp"]
+    }
+  }
+}

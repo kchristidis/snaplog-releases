@@ -1,7 +1,7 @@
 {
   "name": "snaplog",
   "displayName": "Snaplog",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Capture, search, read, copy and trash searchable Mac screenshots with Snaplog, a macOS menu bar app. Needs Snaplog installed in /Applications.",
   "author": {
     "name": "Kostas Christidis",

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Starts the MCP server of the Snaplog app installed in /Applications.
+app=/Applications/Snaplog.app/Contents/MacOS/Snaplog
+if [ ! -x "$app" ]; then
+  echo "Snaplog is not installed. Get it at https://kostas.net/snaplog/" >&2
+  exit 1
+fi
+exec "$app" --mcp

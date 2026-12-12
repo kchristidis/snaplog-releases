@@ -6,6 +6,10 @@ Snaplog processes screenshots and recognized text on the Mac where it runs. It
 does not upload screenshots, OCR text, window titles, browser URLs, preferences,
 or diagnostics to Snaplog or any third party.
 
+When you add an arrow, Snaplog reads the text in the finished image.
+It discards the temporary original. An arrow points something out and
+doesn’t reliably hide sensitive information.
+
 Snaplog stores the following data locally:
 
 - PNG screenshots and their sibling HTML artifacts in the directory the user

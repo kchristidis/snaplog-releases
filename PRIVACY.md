@@ -20,7 +20,8 @@ Snaplog stores the following data locally:
 - App preferences in the current macOS user's preferences store.
 - Trial and license activation state in the current macOS user's login Keychain
   using device-only items, with the signed trial record also mirrored in local
-  preferences.
+  preferences. After deactivation, preferences keep the released activation
+  ID until the Mac removes the saved key.
 - A diagnostic event log at `~/Library/Logs/Snaplog/diagnostics.jsonl` containing
   timestamps, event and error codes, and, where relevant, capture identifiers,
   timings, image dimensions, outcomes and readiness. The log excludes screenshot
